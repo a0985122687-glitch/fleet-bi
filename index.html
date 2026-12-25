@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>運務戰情</title>
+
+  <!-- iPhone / iPad 加入主畫面專屬設定 (PWA / Web Clip) -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="運務戰情">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#080e1c">
+
+  <!-- GitHub Pages 相對路徑 (無開頭斜線) -->
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=515">
+  <link rel="apple-touch-icon-precomposed" sizes="180x180" href="icon.png?v=515">
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png?v=515">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #080e1c;
+      -webkit-overflow-scrolling: touch;
+    }
+    iframe {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      height: 100dvh;
+      border: none;
+      background-color: #080e1c;
+    }
+  </style>
+</head>
+<body>
+  <iframe
+    src="https://yuchao-quote-transport-war-room.hf.space"
+    title="智慧運務戰情室 (Smart Fleet BI)"
+    allow="clipboard-read; clipboard-write; fullscreen"
+    loading="eager">
+  </iframe>
+</body>
+</html>
